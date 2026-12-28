@@ -1,97 +1,72 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/hero-light.svg">
+  <img src="assets/profile/hero-dark.svg" alt="TakuLabs — Software Development, Backend Systems, Cybersecurity" width="1280">
+</picture>
+<p align="center"><strong>Software Development · Backend Systems · Cybersecurity</strong><br>Minecraft systems, integrations and engineering.</p>
 <p align="center">
-  <img src="assets/profile/hero.svg" alt="TakuLabs - Java Backend and Minecraft Systems" width="100%">
+  <code>Java 21</code> · <code>Paper API</code> · <code>Maven</code> · <code>ProtocolLib</code>
 </p>
+<p align="center"><img src="assets/profile/divider.svg" alt="" width="100%"></p>
 
-<p align="center">
-  <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio"><b>Portfolio</b></a>
-  ·
-  <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugin-catalog.md"><b>Plugin Catalog</b></a>
-  ·
-  <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empirecrates.md"><b>EmpireCrates</b></a>
-  ·
-  <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/tree/main/docs/case-studies"><b>Case Studies</b></a>
-</p>
+<p align="center"><a href="https://github.com/TakuLabs/minecraft-plugin-portfolio"><b>Portfolio</b></a> · <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugin-catalog.md"><b>Plugin Catalog</b></a> · <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empirecrates.md"><b>EmpireCrates</b></a> · <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/tree/main/docs/case-studies"><b>Case Studies</b></a> · <a href="https://fruity.bio/takulabs"><b>Fruity</b></a></p>
 
-<p align="center">
-  <code>Java 21</code>
-  <code>Paper API</code>
-  <code>Maven</code>
-  <code>ProtocolLib</code>
-</p>
+## About
 
-<p align="center">
-  <img src="assets/profile/divider.svg" alt="" width="100%">
-</p>
+I build Java software with a focus on backend integrations, infrastructure tooling and game systems. Much of my recent work is for Minecraft servers, where I use Paper and Bukkit to build plugins, shared services and gameplay features.
 
-## Development Focus
+The Minecraft portfolio currently has 61 plugin detail pages, with project overviews and engineering case studies alongside the catalog.
 
-I build Java-based Minecraft plugins and server systems with Paper, focusing on gameplay, economy, moderation and backend integrations.
+## Focus areas
 
-My portfolio currently includes 51 Minecraft plugins. Larger projects have detail pages with code examples and technical notes, while private server code and deployment details stay out of the public repo.
+- **Software development:** Java applications and modular systems.
+- **Backend and integrations:** persistence, APIs and service boundaries.
+- **Infrastructure and automation:** developer tooling and server-side operations.
+- **Cybersecurity research interests:** abuse resistance, moderation and defensive controls in server software.
+- **Game development:** Minecraft gameplay and economy systems.
 
-## Featured Projects
+## Flagship projects
 
-| Project | Focus |
-| --- | --- |
-| **[OtakuEmpireCore](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuempirecore.md)** | Shared core module with economy and GUI systems |
-| **[OtakuEmpireCoreSMP](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuempirecoresmp.md)** | SMP-focused shared core with economy and GUI systems |
-| **[CookieClicker](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/cookieclicker.md)** | Clicker gameplay systems and persistence |
-| **[EmpireCrates](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empirecrates.md)** | Crate rewards, keys, admin GUI and player progress |
-| **[NovaGuard](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novaguard.md)** | Connection limits and ProtocolLib-backed packet safeguards |
-| **[MythicSpawner](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicspawner.md)** | Spawner tooling with persistent item and block state |
-| **[TakuRTP](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/takurtp.md)** | Random teleport queue and teleport service |
-| **[MythicElevators](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicelevators.md)** | Elevator blocks, movement and configuration |
+<p><a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/projects/takulabs-nexus.md"><img src="assets/profile/projects/nexus.svg" alt="TakuLabs NEXUS — IN DEVELOPMENT" width="900"></a></p>
+<p><a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicborder.md"><img src="assets/profile/projects/mythicborder.svg" alt="MythicBorder — IN DEVELOPMENT" width="900"></a></p>
+<p><a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempire.md"><img src="assets/profile/projects/mythicempire.svg" alt="MythicEmpire project overview" width="900"></a></p>
+<p><a href="https://github.com/TakuLabs/minecraft-plugin-portfolio"><img src="assets/profile/projects/minecraft-portfolio.svg" alt="Minecraft Plugin Portfolio — 61 detail pages" width="900"></a></p>
+
+**More selected work:** [OtakuEmpireCore](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuempirecore.md) · [OtakuEmpireCoreSMP](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuempirecoresmp.md) · [CookieClicker](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/cookieclicker.md) · [EmpireCrates](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empirecrates.md) · [NovaGuard](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novaguard.md) · [MythicSpawner](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicspawner.md) · [TakuRTP](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/takurtp.md) · [MythicElevators](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicelevators.md)
 
 <p align="center">
   <a href="https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empirecrates.md">
     <img src="https://raw.githubusercontent.com/TakuLabs/minecraft-plugin-portfolio/main/assets/empirecrates/crate-showcase.gif" alt="EmpireCrates in-game crate showcase" width="820">
   </a>
 </p>
-
 <p align="center"><sub>EmpireCrates in-game showcase</sub></p>
 
-## Plugins
+## TakuLabs NEXUS
 
-All 51 plugins are linked below. The full catalog adds versions, categories, tests and code excerpts.
+**Private project · IN DEVELOPMENT**
 
-### Core / Infrastructure
+NEXUS is a private security and software development project focused on organizing authorized security assessments, penetration-testing workflows, technical analysis, project management and reporting.
 
-[EmpireSuite](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empiresuite.md) · [EmpireSuiteStandalone](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empiresuitestandalone.md) · [MythicEmpireControl](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempirecontrol.md) · [NovaContainerOptimizer](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novacontaineroptimizer.md) · [OtakuEmpireCore](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuempirecore.md) · [OtakuEmpireCoreSMP](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuempirecoresmp.md) · [OtakuSuite](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakusuite.md) · [StaffSuiteStandalone](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/staffsuitestandalone.md)
+[NEXUS project overview](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/projects/takulabs-nexus.md).
 
-### Economy
+## Engineering approach
 
-[EmpireCrates](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empirecrates.md) · [EmpireRedeem](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empireredeem.md) · [EmpireSellStandalone](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/empiresellstandalone.md) · [MythicEmpireLottery](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempirelottery.md) · [MythicEmpireShop](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempireshop.md) · [MythicEmpireSMPShop](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempiresmpshop.md) · [MythicEmpireSurvivalShop](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempiresurvivalshop.md) · [NovaAH](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novaah.md) · [NovaShop](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novashop.md) · [OrderShop](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/ordershop.md) · [OtakuAdminShop](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuadminshop.md) · [OtakuAuctionHouse](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuauctionhouse.md) · [OtakuKeys](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakukeys.md) · [TakuLabsSell](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/takulabssell.md)
+Recent project work uses explicit module boundaries, keeps server adapters separate from domain and persistence code, and combines automated checks with manual server acceptance where runtime behavior matters. Planned work stays separate from implemented behavior.
 
-### Gameplay
+## Case studies
 
-[CookieClicker](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/cookieclicker.md) · [MythicElevators](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicelevators.md) · [MythicSpawner](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicspawner.md) · [Nova3x3Miner](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/nova3x3miner.md) · [OtakuGrabstein](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakugrabstein.md) · [OtakuLevelEnchants](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakulevelenchants.md) · [OtakusEnchants](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakusenchants.md) · [OtakusEnderChestSystem](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakusenderchestsystem.md) · [ThrowableSpawnEggs](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/throwablespawneggs.md) · [YoruBirthday](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/yorubirthday.md)
+- [SellChest performance](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/sellchest-performance.md)
+- [Discord and Minecraft platform boundaries](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/discord-minecraft-platform.md)
+- [Container optimization](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/container-optimization.md)
+- [Bounty abuse prevention](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/bounty-abuse-prevention.md)
 
-### Moderation / Security
+## Technologies and tools
 
-[MythicEmpireBanSystem](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempirebansystem.md) · [NovaAnticheat](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novaanticheat.md) · [NovaGuard](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novaguard.md) · [NovaSMPBanSystem](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novasmpbansystem.md) · [Ota-Pl-Hide](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/ota-pl-hide.md) · [OtakuAC](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuac.md)
+**Core:** Java 21 · Paper API · Bukkit API · Maven · YAML · JUnit<br>
+**Integrations:** Vault · PlayerPoints · PlaceholderAPI · ProtocolLib · ModelEngine · JDA · JDBC
 
-### Utilities
+## Portfolio
 
-[BuildServerTools](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/buildservertools.md) · [DecoyRank](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/decoyrank.md) · [ItemSign](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/itemsign.md) · [NovaSMPMsgTpa](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novasmpmsgtpa.md) · [OperatorItems](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/operatoritems.md) · [OtakuFakeChat](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakufakechat.md) · [OtakusChatColor](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakuschatcolor.md) · [OtakusStats](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/otakusstats.md) · [RTPQueue](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/rtpqueue.md) · [TakuRTP](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/takurtp.md)
-
-### Other
-
-[MythicEmpire](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/mythicempire.md) · [NovaAllgemein](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novaallgemein.md) · [NovaSMP](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugins/novasmp.md)
-
-## Engineering Case Studies
-
-| Case Study | Focus |
-| --- | --- |
-| [SellChest Performance](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/sellchest-performance.md) | Per-tick SellChest performance and workload limits |
-| [Discord / Minecraft Platform](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/discord-minecraft-platform.md) | Paper, Discord, database and web module boundaries |
-| [Container Optimization](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/container-optimization.md) | Container and hopper hotspot profiling |
-| [Bounty Abuse Prevention](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/case-studies/bounty-abuse-prevention.md) | Preventing repeated bounty reward abuse |
-
-## Technical Stack / Integrations
-
-`Java 21` · `Maven` · `Paper API` · `Bukkit API` · `YAML` · `Vault` · `PlayerPoints` · `PlaceholderAPI` · `ProtocolLib` · `ModelEngine` · `JDA` · `JDBC` · `JUnit`
-
-## Links
-
-- [Full Minecraft plugin portfolio](https://github.com/TakuLabs/minecraft-plugin-portfolio)
-- [Plugin catalog](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugin-catalog.md)
+- [Minecraft plugin portfolio](https://github.com/TakuLabs/minecraft-plugin-portfolio)
+- [Full plugin catalog (61 plugins)](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/plugin-catalog.md)
+- [TakuLabs NEXUS project overview](https://github.com/TakuLabs/minecraft-plugin-portfolio/blob/main/docs/projects/takulabs-nexus.md) — IN DEVELOPMENT · Private Project

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" role="img" aria-labelledby="t d">
+  <title id="t">Minecraft Plugin Portfolio — 61 plugin detail pages</title><desc id="d">The Minecraft plugin portfolio with a 61-project catalog and engineering case studies.</desc>
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101016"/><stop offset="1" stop-color="#20152b"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c4b5fd" stroke-opacity=".06"/></pattern></defs>
+  <rect x="1" y="1" width="758" height="228" rx="14" fill="url(#b)" stroke="#a855f7" stroke-opacity=".62" stroke-width="2"/><rect x="2" y="2" width="756" height="226" rx="13" fill="url(#g)"/>
+  <path d="M608 48H691L719 76V147L691 175H608L580 147V76Z" fill="#1a1523" stroke="#c084fc" stroke-opacity=".66" stroke-width="2"/><path d="M606 90H694M606 111H694M606 132H694" stroke="#d8b4fe" stroke-opacity=".66" stroke-width="2"/><circle cx="617" cy="78" r="3" fill="#c4b5fd"/><circle cx="630" cy="78" r="3" fill="#a855f7"/>
+  <text x="38" y="78" fill="#f5f3ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="1">MINECRAFT PORTFOLIO</text>
+  <text x="38" y="119" fill="#d8b4fe" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">JAVA / PAPER / SERVER SYSTEMS</text>
+  <text x="38" y="153" fill="#c4b5fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">61 PLUGIN DETAIL PAGES</text>
+  <path d="M38 182H510" stroke="#a855f7" stroke-opacity=".5"/><text x="38" y="207" fill="#aaa0b7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing=".7">PLUGIN CATALOG / ENGINEERING CASE STUDIES</text>
+</svg>

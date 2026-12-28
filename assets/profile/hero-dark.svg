@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">TakuLabs — Software Development, Backend Systems, Cybersecurity</title>
+  <desc id="desc">A dark technical banner with a subtle grid, violet geometric mark and static TakuLabs wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="0.62" stop-color="#12101a"/>
+      <stop offset="1" stop-color="#0e0c15"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a855f7" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#b9a2ff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <ellipse cx="986" cy="171" rx="242" ry="220" fill="url(#glow)"/>
+  <path d="M1 2H1199V338H1Z" fill="none" stroke="#8d74b9" stroke-opacity="0.26" stroke-width="2"/>
+  <path d="M42 42H1158" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M42 298H1158" stroke="#a855f7" stroke-opacity="0.18" stroke-width="1"/>
+  <path d="M927 68L1084 68L1150 134L1150 208L1084 274L927 274L861 208L861 134Z" fill="#171321" fill-opacity="0.82" stroke="#a855f7" stroke-opacity="0.48" stroke-width="2"/>
+  <path d="M958 94L1053 94L1095 136L1095 206L1053 248L958 248L916 206L916 136Z" fill="none" stroke="#c084fc" stroke-opacity="0.34" stroke-width="2"/>
+  <path d="M1005 112V230M946 171H1064M964 130L1047 213M1047 130L964 213" stroke="#c4b5fd" stroke-opacity="0.56" stroke-width="3"/>
+  <circle cx="1005" cy="171" r="10" fill="#e9d5ff"/>
+  <circle cx="1005" cy="171" r="24" fill="none" stroke="#a855f7" stroke-opacity="0.74" stroke-width="2"/>
+  <circle cx="1005" cy="171" r="43" fill="none" stroke="#a855f7" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 8"/>
+  <path d="M42 42H68M42 42V68M1158 42H1132M1158 42V68M42 298H68M42 298V272M1158 298H1132M1158 298V272" fill="none" stroke="#c084fc" stroke-opacity="0.72" stroke-width="2"/>
+  <text x="82" y="188" fill="#f5f3ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="750" letter-spacing="7">TAKULABS</text>
+  <path d="M86 214H500" stroke="url(#edge)" stroke-width="3"/>
+</svg>

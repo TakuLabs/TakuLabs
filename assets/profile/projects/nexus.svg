@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" role="img" aria-labelledby="t d">
+  <title id="t">TakuLabs NEXUS — IN DEVELOPMENT</title><desc id="d">Private cybersecurity and software development project focused on assessment workflows, analysis and reporting.</desc>
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100d18"/><stop offset="1" stop-color="#21152f"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c4b5fd" stroke-opacity=".06"/></pattern></defs>
+  <rect x="1" y="1" width="758" height="228" rx="14" fill="url(#b)" stroke="#a855f7" stroke-opacity=".7" stroke-width="2"/><rect x="2" y="2" width="756" height="226" rx="13" fill="url(#g)"/>
+  <path d="M615 40L686 40L718 72L718 143L686 175L615 175L583 143L583 72Z" fill="#231832" stroke="#c084fc" stroke-opacity=".65" stroke-width="2"/><path d="M650 56V159M600 107H701M618 74L682 139M682 74L618 139" stroke="#d8b4fe" stroke-opacity=".63" stroke-width="2"/><circle cx="650" cy="107" r="8" fill="#e9d5ff"/>
+  <text x="38" y="78" fill="#f5f3ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="1.2">TAKULABS NEXUS</text>
+  <text x="38" y="118" fill="#d8b4fe" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.3">CYBERSECURITY &amp; SOFTWARE DEVELOPMENT</text>
+  <text x="38" y="151" fill="#c4b5fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">Private project · IN DEVELOPMENT</text>
+  <path d="M38 182H510" stroke="#a855f7" stroke-opacity=".5"/><text x="38" y="207" fill="#aaa0b7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing=".7">ASSESSMENT WORKFLOWS / ANALYSIS / REPORTING</text>
+</svg>

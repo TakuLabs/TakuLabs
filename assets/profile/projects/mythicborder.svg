@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" role="img" aria-labelledby="t d">
+  <title id="t">MythicBorder — IN DEVELOPMENT</title><desc id="d">An in-development modular survival challenge system.</desc>
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101016"/><stop offset="1" stop-color="#20152b"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c4b5fd" stroke-opacity=".06"/></pattern></defs>
+  <rect x="1" y="1" width="758" height="228" rx="14" fill="url(#b)" stroke="#a855f7" stroke-opacity=".62" stroke-width="2"/><rect x="2" y="2" width="756" height="226" rx="13" fill="url(#g)"/>
+  <path d="M608 43H692L721 72V145L692 174H608L579 145V72Z" fill="#191522" stroke="#c084fc" stroke-opacity=".7" stroke-width="2"/><path d="M596 58H680L704 82V135L680 159H596L572 135V82Z" fill="none" stroke="#a855f7" stroke-opacity=".5" stroke-width="2"/><path d="M620 107H678M649 77V137" stroke="#d8b4fe" stroke-width="3"/><circle cx="649" cy="107" r="9" fill="#c4b5fd"/>
+  <text x="38" y="78" fill="#f5f3ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="1.2">MYTHICBORDER</text>
+  <text x="38" y="119" fill="#d8b4fe" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">MINECRAFT / GAME SYSTEMS</text>
+  <text x="38" y="153" fill="#c4b5fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">IN DEVELOPMENT</text>
+  <path d="M38 182H510" stroke="#a855f7" stroke-opacity=".5"/><text x="38" y="207" fill="#aaa0b7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing=".7">MODULAR SURVIVAL CHALLENGE SYSTEM</text>
+</svg>

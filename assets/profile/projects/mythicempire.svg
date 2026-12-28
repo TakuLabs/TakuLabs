@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" role="img" aria-labelledby="t d">
+  <title id="t">MythicEmpire — Minecraft plugin</title><desc id="d">A Minecraft plugin project overview, with no lifecycle status asserted.</desc>
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101016"/><stop offset="1" stop-color="#1c1825"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c4b5fd" stroke-opacity=".06"/></pattern></defs>
+  <rect x="1" y="1" width="758" height="228" rx="14" fill="url(#b)" stroke="#8b72a9" stroke-opacity=".68" stroke-width="2"/><rect x="2" y="2" width="756" height="226" rx="13" fill="url(#g)"/>
+  <path d="M620 48L690 48L718 76V147L690 175H620L592 147V76Z" fill="#211b2b" stroke="#c4b5fd" stroke-opacity=".5" stroke-width="2"/><path d="M629 70H681L700 89V136L681 155H629L610 136V89Z" fill="none" stroke="#a855f7" stroke-opacity=".65" stroke-width="2"/><path d="M631 112L650 91L669 112L650 135Z" fill="#c4b5fd" fill-opacity=".23" stroke="#d8b4fe" stroke-width="2"/>
+  <text x="38" y="78" fill="#f5f3ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="1.2">MYTHICEMPIRE</text>
+  <text x="38" y="119" fill="#d8b4fe" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">MINECRAFT PLUGIN</text>
+  <text x="38" y="153" fill="#c4b5fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">PROJECT OVERVIEW</text>
+  <path d="M38 182H510" stroke="#a855f7" stroke-opacity=".5"/><text x="38" y="207" fill="#aaa0b7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing=".7">DETAILS IN THE PLUGIN CATALOG</text>
+</svg>
